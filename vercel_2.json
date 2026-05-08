@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Dashboard_CentroNeurociencias.html" },
+    { "source": "/(.*)", "destination": "/Dashboard_CentroNeurociencias.html" }
+  ]
+}
